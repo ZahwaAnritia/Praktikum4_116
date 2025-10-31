@@ -21,6 +21,8 @@ fun FormDataDiri(modifier: Modifier = Modifier) {
     var jenis by remember { mutableStateOf("") }
     var status by remember { mutableStateOf("") }
 
+    var showDialog by remember { mutableStateOf(false) }
+
     val gender: List<String> = listOf("Laki-laki", "Perempuan")
     val statusPerkawinan: List<String> = listOf("Janda", "Lajang", "Duda")
 
